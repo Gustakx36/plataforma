@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Simulados — Concursos Públicos de Limeira 2026</title>
+<meta name="description" content="Plataforma de simulados para os Concursos Públicos 01/2026 e 02/2026 da Prefeitura Municipal de Limeira: Guarda Civil Municipal, Assistente Administrativo e Analista de Sistemas.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="topo">
+  <div class="topo-int">
+    <span class="brasao">Limeira · SP</span>
+    <h1 id="topo-titulo">Simulados · Concursos Públicos de Limeira 2026</h1>
+    <div class="topo-acoes" id="topo-acoes"></div>
+  </div>
+</header>
+
+<main class="envelope" id="raiz">
+  <noscript>
+    <div class="aviso erro" style="margin-top:24px">
+      <b>Ative o JavaScript</b>
+      A plataforma funciona inteiramente no navegador, sem servidor, e precisa de JavaScript
+      para gerar os simulados e guardar seu progresso.
+    </div>
+  </noscript>
+</main>
+
+<footer class="envelope rodape">
+  <p>
+    Plataforma de estudo não oficial, sem vínculo com a Prefeitura Municipal de Limeira
+    ou com o AVANÇASP. Estrutura das provas, conteúdo programático e critérios foram extraídos
+    dos Editais 01/2026 e 02/2026, publicados no Jornal Oficial de Limeira nº 7294, de 31/07/2026.
+  </p>
+  <p>
+    Antes da prova, confira no site do AVANÇASP se houve retificação posterior.
+    Verificação mais recente feita em 16/08/2026: o Edital 01/2026 recebeu a Retificação nº 1
+    (13/08/2026), que não alterou Assistente Administrativo nem Analista de Sistemas;
+    o Edital 02/2026 não recebeu retificação.
+  </p>
+  <p>
+    Todo o progresso fica guardado neste navegador, no seu computador. Nada é enviado para
+    lugar nenhum.
+  </p>
+</footer>
+
+<!-- 1. Configuração autoritativa vinda dos editais -->
+<script src="js/data/edital.js"></script>
+
+<!-- 2. Núcleo -->
+<script src="js/core/store.js"></script>
+<script src="js/core/bank.js"></script>
+<script src="js/core/selector.js"></script>
+<script src="js/core/exam.js"></script>
+
+<!-- 3. Banco de questões -->
+<script src="js/data/q-lp-medio.js"></script>
+<script src="js/data/q-lp-superior.js"></script>
+<script src="js/data/q-mrl.js"></script>
+<script src="js/data/q-info.js"></script>
+<script src="js/data/q-esp-gcm.js"></script>
+<script src="js/data/q-esp-aa.js"></script>
+<script src="js/data/q-esp-as.js"></script>
+
+<!-- 4. Interface -->
+<script src="js/ui/comum.js"></script>
+<script src="js/ui/telas.js"></script>
+<script src="js/app.js"></script>
+
+</body>
+</html>
